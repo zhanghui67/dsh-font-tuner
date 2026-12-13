@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Font tuner",
+    "description": "Enlarges conversation text (100%–180% of the Appearance font size) and the left workspace list (100%–160%), with one slider each on the plugin page.",
+    "detail": "docs/DETAIL.md"
+  }
+}
